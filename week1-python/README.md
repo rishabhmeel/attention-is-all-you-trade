@@ -1,41 +1,102 @@
- ## Week-1 Assignment
-Go through each of the .ipynb files in the directory and write your code between the `<start>` (your code) `<end>` markers. Once completed, push your changes to your forked repository.
-In this assignment, you will work with the AAPL.csv dataset to practice data inspection, summary statistics, and data visualization using Pandas and Matplotlib.
-The dataset contains historical stock market data for Apple Inc. (AAPL) and will be used throughout the assignment to explore data analysis and plotting techniques in Python.
-## Week-1 Resources
+# Week 1: Python for C++ People
+### TVA Orientation
 
-## Python Basics
+> **TVA case file, Earth-616.** New Variants have to clear orientation before the TVA lets them touch a trading bot. Good news, orientation is just python.
 
-Throughout this project, you will primarily use Python for coding. While an in-depth knowledge of the language is not required, understanding basic data types, data structures, loops, functions, and file operations is essential. Here are some resources to help you with Python basics:
+This week is python, numpy, pandas and matplotlib. No finance knowledge needed, the notebooks explain whatever you need (and nothing more, trust me).
 
-- [Python Basics Video](https://youtu.be/kqtD5dpn9C8?feature=shared)
-- [W3Schools Python Tutorial](https://www.w3schools.com/python/)
-- [Python Basics Playlist](https://youtube.com/playlist?list=PLzMcBGfZo4-mFu00qxl0a67RhjjZj3jXm&feature=shared)
+**Time:** around 6-7 hours depending on how noob you are.
 
-## Colab Notebooks
+---
 
-In this project, we'll use Colab Jupyter Notebooks for coding exercises. Colab allows you to write and run code in separate cells, facilitating easier debugging. It's a hosted Jupyter notebook service with free access to computing resources, including GPUs and TPUs. Learn the basics of Colab with this [introduction guide](https://youtu.be/iMlMfrXJYSg?feature=shared).
+## Your posting
 
-## NumPy Basics
+So the TVA has posted you to **Stark Industries** for onboarding. Two problems are waiting for you.
 
-NumPy (Numerical Python) is a fundamental library for linear algebra in Python. It plays a crucial role in AI/ML and data science by enabling efficient mathematical and logical operations on arrays. Explore NumPy through the following resources:
+**Mission 1: JARVIS Needs an Intern**
+Peter swung into a crane last night and destroyed his suit. Tony isn't mad, he's *disappointed* (which is worse, ask your parents). JARVIS is fixing it and dumping all the boring parts on the new intern, aka you. JARVIS does all its maths in numpy and refuses to write loops, you'll see why.
 
-- [NumPy Quickstart Tutorial](https://numpy.org/doc/stable/user/quickstart.html)
-- [NumPy W3Schools Tutorial](https://www.w3schools.com/python/numpy/default.asp)
-- [NumPy Video Tutorial](https://youtu.be/QUT1VHiLmmI?feature=shared)
+**Mission 2: Rent Is Due**
+Suit's fixed, Peter's bank account is not. Aunt May's rent is due on Friday, and Flash won't shut up about how he "bought Apple years ago, bro". Ned somehow found 11 years of Apple's stock data. Help Peter figure out if Flash is lying, and if buy-and-hold would've paid the rent.
 
-## Matplotlib
+---
 
-Matplotlib is Python's essential plotting library, widely used for data visualization. It supports various types of plots and is the foundation for other visualization packages like pandas and Seaborn. Get familiar with Matplotlib through these resources:
+## What to do (in order)
 
-- [Matplotlib W3Schools Intro](https://www.w3schools.com/python/matplotlib_intro.asp)
-- [Matplotlib Documentation](https://matplotlib.org/)
-- [Matplotlib Video Tutorial](https://youtu.be/OZOOLe2imFo?feature=shared)
+1. **Learn basic python.** Variables, loops, functions, lists and dicts. If you know C++ this is one evening max. Use W3Schools (links below), skip whatever looks boring.
+2. **`NumPy_Assignment.ipynb`** (Mission 1): arrays, reshaping, slicing, broadcasting, and why loops are slow. *(Core)*
+3. **`Matplotlib_and_pandas.ipynb`** (Mission 2): load the Apple data, plot it, moving averages, daily returns, and find out what ₹10,000 of buy-and-hold turns into. *(Core, the Optional / Bonus parts are actually optional)*
 
-## Pandas
+---
 
-Pandas is a Python library used for working with datasets. It is a fast, powerful, flexible and easy to use open source data analysis and manipulation tool. Pandas has data structures for data analysis. The most commonly used data structures are Series and DataFrame. Series is one-dimensional. It consists of one column. DataFrame is two dimensional. It consists of rows and columns. For basic introduction use the following guide:
+## Setup (once, for the whole project)
 
-- [Pandas Documentation](https://pandas.pydata.org/)
-- [W3Schools Pandas Tutorial](https://www.w3schools.com/python/pandas/default.asp)
-- [Pandas Video Tutorial](https://youtu.be/vmEHCJofslg?feature=shared)
+Everyone uses the same setup: **VS Code + venv + Jupyter inside VS Code.** If your setup is same as mine, your errors will also be same as mine, and i can actually help you. Doing something fancy? you're on your own bro.
+
+### 1. Install stuff
+- [VS Code](https://code.visualstudio.com/)
+- Open Extensions (`Ctrl+Shift+X`), install **Python** and **Jupyter** (both by Microsoft).
+- Windows people: also install the **WSL** extension and open the repo from inside WSL. (said it in the main readme, will keep saying it)
+
+### 2. Make the venv (in the repo root, NOT inside week1-python)
+Open the repo folder in VS Code, open a terminal (`` Ctrl+` ``):
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+cd week1-python
+pip install -r requirements.txt
+```
+
+If you see `(.venv)` at the start of your terminal line, it worked. Yayyy
+
+> `python3 -m venv` failing on Ubuntu/WSL? run `sudo apt install python3-venv` and try again.
+
+Every new terminal, run `source .venv/bin/activate` again. VS Code does it on its own if it detects the kernel, but sometimes it gets high idk.
+
+### 3. Pick the kernel
+Open any `.ipynb` → **Select Kernel** (top right) → **Python Environments** → **.venv**.
+
+Run the first cell, if it imports without errors you're in.
+
+> Don't commit `.venv`. It's already in `.gitignore` so you'd have to try really hard.
+
+---
+
+## How the notebooks work
+
+- Write your code **only between `<START>` and `<END>`**.
+- Run the cell. If an `assert` below it fails, your answer is wrong. If nothing complains, you're good.
+- Stuck? docs first, then ask on the group. AI is fine for syntax but if you can't explain your own code, the TVA will know. (they always know)
+
+---
+
+## Resources
+
+Don't read all of these, open them when you're stuck.
+
+W3Schools is nice, documentation is bhagvad gita (mene bhi nhi padhi aaj tk).
+
+| Topic | W3Schools | Official docs |
+|---|---|---|
+| Python | [Python Tutorial](https://www.w3schools.com/python/) | [Python Tutorial](https://docs.python.org/3/tutorial/) |
+| NumPy | [NumPy Tutorial](https://www.w3schools.com/python/numpy/default.asp) | [NumPy Quickstart](https://numpy.org/doc/stable/user/quickstart.html) |
+| Pandas | [Pandas Tutorial](https://www.w3schools.com/python/pandas/default.asp) | [10 minutes to pandas](https://pandas.pydata.org/docs/user_guide/10min.html) |
+| Matplotlib | [Matplotlib Intro](https://www.w3schools.com/python/matplotlib_intro.asp) | [Pyplot tutorial](https://matplotlib.org/stable/tutorials/pyplot.html) |
+
+---
+
+## Orientation complete?
+
+Suit fixed. Flash fact-checked. Rent... still due.
+
+Save your work:
+
+```bash
+git add week1-python
+git commit -m "orientation complete"
+git push origin <your-name>
+```
+
+Then go touch grass or play GTA 6, grass in gta6 perhaps.
+Week 2, Peter builds a bot to beat Flash.

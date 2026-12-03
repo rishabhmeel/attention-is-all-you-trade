@@ -1,0 +1,71 @@
+# =========================
+# C / C++ build artifacts
+# =========================
+*.o
+*.obj
+*.d
+*.a
+*.so
+*.exe
+a.out
+*.dSYM/
+/build/
+/install/
+/log/
+/bin/
+cmake-build-*/
+compile_commands.json
+core
+vgcore.*
+
+# =========================
+# Python
+# =========================
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# =========================
+# Python packaging
+# =========================
+/dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Logs & runtime files
+# =========================
+*.log
+*.err
+*.pid
+
+# =========================
+# Editors / OS junk
+# =========================
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# =========================
+# Secrets / environment
+# =========================
+.env
+.env.*
+!.env.example
+
+
+
+stories.md

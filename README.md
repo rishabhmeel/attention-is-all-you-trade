@@ -1,175 +1,108 @@
 # Attention Is All You Trade
-### From zero Python to a tiny attention model on stock data
 
-> Ever wondered if a bot could trade better than you? Let's find out.
 
-A beginner-friendly, 6-week guided project for **WiDS 6.0** (Analytics Club, IIT Bombay).
-You start with no Python, build a rule-based trading bot, learn how neural networks work, and finish by implementing **attention**, the idea behind modern AI, and testing it on real price data.
+> **Welcome, Variant.** The Trade Variance Authority has flagged you for six weeks of Python, trading bots and AI. Resistance is futile. Snacks are recommended.
 
----
+You'll learn Python from scratch, build a bot that trades stocks (on paper, relax), and finish by writing **attention**, the idea behind ChatGPT, yourself.
 
-## Who is this for?
-
-Anyone. First-years, juniors and seniors are all welcome.
-
-**Prerequisites:** nothing but enthusiasm.
-If you can write `int main() { return 0; }`, you're already overqualified. In Python that program is an empty file, and you'll have to survive without semicolons and curly braces. Bring your own emotional support.
-
-No prior Python, finance or machine learning experience is needed. We teach all of it.
+(using gpt to make gpt??, don't do too much ai pls)
 
 ---
 
-## Time commitment
+## Step 0: Get your gear
+- A **GitHub account**: [github.com/signup](https://github.com/signup). Pick a username you won't regret during placements.
+- **Git** on your laptop: [git-scm.com/downloads](https://git-scm.com/downloads). Check it worked with `git --version`.
+(would recommend using wsl broo, windows too hard to maintain, trust me, I use arch btw.)
 
-| Level | Hours per week |
-|---|---|
-| Core tasks only | about 5 |
-| Core + optional challenges | up to 8 |
+## Step 1: Fork this repo (create your own timeline)
+Click the **Fork** button at the top right(i think) of this page. You now have your own copy at `github.com/<your-variant-id-here>/attention-is-all-you-trade`.
 
-Every week has a short **core** task that everyone should finish, and **optional** challenges for those who want to go further. Skipping the optional ones is completely fine. Skipping the core ones is how you end up lost in Week 4, so don't.
+Yayyyy
 
----
+It's your branch of the multiverse, so break whatever you like.(not the screen tho)
 
-## Timeline
-
-### Week 1: Python for C++ people
-- Python syntax mapped to C++ (variables, loops, functions, lists vs vectors, dicts vs maps)
-- NumPy, Pandas, Matplotlib basics
-- **Core:** load a stock CSV and plot the price with a 20-day moving average
-- **Optional:** extra practice problems
-
-### Week 2: The 2D-array bot
-- What OHLCV data is, and what moving averages and RSI tell you
-- Treat the price table as a 2D array and walk down it day by day
-- Buy and sell using a moving-average rule
-- **Core:** your bot's final profit, compared with buy-and-hold
-- **Optional:** add an RSI rule, add transaction costs, try a second stock
-
-### Week 3: Neural networks, just enough
-- What a neural network is, using a ready-made PyTorch notebook
-- A 30-minute story about LSTMs, and why people looked for something better
-- **Core:** train a tiny model to predict next-day up or down, using earlier years for training and later years for testing
-- **Optional:** tune the window size and number of epochs
-
-### Week 4: Attention
-- Why attention was invented
-- Queries, keys and values, and the formula `softmax(QKᵀ / √d) V`
-- **Core:** write `attention()` in NumPy and plot a heatmap on a toy sequence
-- **Optional:** multi-head attention, positional encoding
-
-### Week 5: A tiny attention model on prices
-- A small model that reads the last 30 days of returns and predicts up or down
-- Attention layer written by hand, plus a linear output layer
-- Plot which days the model looked at
-- Plug the model into your Week 2 bot and compare it with the baselines
-- **Core:** results plus a short write-up of what worked and what didn't
-- **Optional:** a full Transformer block, several stocks
-
-### Week 6: Buffer and showcase
-- Catch up on anything you missed
-- Present your bot, your attention heatmap and your results
-- **Optional:** a peek at reinforcement learning, or Andrej Karpathy's "Let's build GPT"
-
----
-
-## What to expect
-
-- **Starter code:** Colab notebooks with fill-in-the-blank cells, so there are no install problems.
-- **Self-checks:** quick `assert` tests tell you whether your code is right without waiting for a mentor.
-- **Honest testing:** you always test on data the model has never seen, and always compare against buy-and-hold.
-- **Near coin-flip results:** don't be surprised. Predicting markets is very hard, and learning *why* strategies that look brilliant on paper fall apart is one of the main goals of this project.
-
----
-
-## Tech stack
-
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- yfinance
-- PyTorch
-- Google Colab
-
----
-
-## Learning resources
-
-| Topic | Resource |
-|---|---|
-| Python | Python official tutorial, plus the Week 1 cheat sheet |
-| NumPy and Pandas | Official "10 minutes to pandas" and the NumPy beginner guide |
-| Neural networks | 3Blue1Brown's neural network series |
-| Attention | 3Blue1Brown's transformer videos |
-| Attention | Jay Alammar, "The Illustrated Transformer" |
-| Attention | "Attention Is All You Need" (Vaswani et al., 2017), read Section 3.2 together |
-| Going further | Andrej Karpathy, "Let's build GPT" |
-
----
-
-## Basic GitHub workflow
-
-1. **Fork** this repository using the Fork button on GitHub.
-2. **Clone** your fork:
-   ```bash
-   git clone <your-fork-link>
-   cd <project-folder>
-   ```
-3. **Add the upstream remote:**
-   ```bash
-   git remote add upstream <original-repository-link>
-   ```
-4. **Create a branch** for your work:
-   ```bash
-   git checkout -b <your-name>-week1
-   ```
-5. **Make changes, then stage and commit:**
-   ```bash
-   git status
-   git add .
-   git commit -m "Meaningful commit message"
-   ```
-6. **Push** and open a **Pull Request**:
-   ```bash
-   git push origin <your-name>-week1
-   ```
-7. **Sync your fork** before starting the next week:
-   ```bash
-   git checkout main
-   git pull upstream main
-   git push origin main
-   ```
-
----
-
-## Repository structure
-
-```
-.
-├── week1_python/
-├── week2_bot/
-├── week3_neural_nets/
-├── week4_attention/
-├── week5_attention_trading/
-├── week6_showcase/
-└── README.md
+## Step 2: Clone it to your laptop
+```bash
+git clone https://github.com/<your-variant-id-here>/attention-is-all-you-trade.git
+cd attention-is-all-you-trade
 ```
 
-Each week's folder has its own notebook and a short instructions file.
+## Step 3: Link back to the Sacred Timeline
+This lets you pull in new weeks when they drop.
+```bash
+git remote add upstream https://github.com/rishabhmeel/attention-is-all-you-trade.git
+```
+
+## Step 4: Make your own branch
+```bash
+git checkout -b <your-name>
+```
+pls don't name your branch to doom, other people will also have the same idea and cockblock you in the PR list.
+
+For example, `git checkout -b not-doom` (also don't use this example). **All your work goes on this branch.** Never work on `main`. `main` belongs to the Sacred Timeline, and the TVA prunes people who mess with it.
+
+## Step 5: Start Week 1
+Head to [week1-python/README.md](week1-python/README.md). Everything else is explained there.
 
 ---
 
-## Mentor
+## Every week after that
 
-- **Mentor:** `<your name>`
-- **Contact:** `<email or Discord/WhatsApp group>`
+**1. Pull in the new week**
+```bash
+git checkout main
+git pull upstream main
+git push origin main
+git checkout <your-name>
+git merge main
+```
+Merging is a bit complicated sometimes, i will try my best to not induce errors but try not to fuck up by spamming random git commands. That's how Nexus events happen.
+
+May 'git reflog' save us.
+
+**2. Do the week.** Read that week's README, finish the **core** task, and try the **optional** ones if you're feeling heroic. (i may be lazy some week to make optional tasks lol, but will try my best :)
+
+**3. Save your work**
+```bash
+git add .
+git commit -m "week 2 done"
+git push origin <your-variant-id>
+```
+**4. Submit when asked.** Open a **Pull Request** from your branch to this repo. I'll review it and approve it. TODO: rewrite this shii, too vague
 
 ---
 
-## Disclaimer
+## The six weeks
 
-This project is for learning only. Nothing here is financial advice, and no model in this repository should be used to trade real money.
+| Week | What you'll do | Start here |
+|---|---|---|
+| 1 | Python for C++ people | [week1-python](week1-python/) |
+| 2 | Build a rule-based trading bot | coming soon |
+| 3 | Neural networks, just enough | coming soon |
+| 4 | Attention, the idea behind modern AI | coming soon |
+| 5 | Attention on real stock prices | coming soon |
+| 6 | Catch up and doubts i guess | coming soon |
+
+---
+ehhhh, i don't know about this table, may change things depending on how heavy things might be, 
+## TVA rules
+- **Skip a core task and you'll be lost by Week 4.** Consider yourself warned.
+
+- **Use AI to get unstuck, not to do the work.** The `assert` checks are there so you know when you've actually got it.
+
+- **About 5 hours a week.** Core tasks are a must. Optional tasks are actually optional.
+
+- **Your bot will probably not make you rich.** Coin-flip results are normal. Working out *why* is the real lesson.
 
 ---
 
-Have fun, and may your bot beat buy-and-hold, or at least teach you why it didn't.
+## Stuck?
+Your mentors are me Rishabh Meel, and Adhyayan Saha(he/she has yet and probably will not have a commit on this repo but anyways), please reach out to us on the whatsapp group.  
+
+Nobody gets pruned for asking(I promise).
+
+---
+
+*For learning only. Not financial advice. Don't trade real money with anything in here. The TVA does not cover your losses.*
+
+**For all time. Always.**

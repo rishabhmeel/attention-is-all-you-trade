@@ -1,5 +1,6 @@
 # =========================
 # C / C++ build artifacts
+# (for the C++ people who refuse to let go)
 # =========================
 *.o
 *.obj
@@ -20,6 +21,7 @@ vgcore.*
 
 # =========================
 # Python
+# (Jupyter's secret diary of your mistakes lives here too)
 # =========================
 venv/
 .venv/
@@ -40,6 +42,7 @@ __pycache__/
 
 # =========================
 # Logs & runtime files
+# (nobody is reading your 4000-line error log)
 # =========================
 *.log
 *.err
@@ -47,6 +50,7 @@ __pycache__/
 
 # =========================
 # Editors / OS junk
+# (Mac and Windows users, we see you)
 # =========================
 .DS_Store
 Thumbs.db
@@ -61,11 +65,13 @@ Thumbs.db
 
 # =========================
 # Secrets / environment
+# (commit these and Doom gets your keys)
 # =========================
 .env
 .env.*
 !.env.example
 
-
-
+# =========================
+# Classified TVA archives
+# =========================
 stories.md

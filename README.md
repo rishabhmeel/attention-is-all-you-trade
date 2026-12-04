@@ -16,8 +16,6 @@ You'll learn Python from scratch, build a bot that trades stocks (on paper, rela
 
 ## Step 0.5: Play the git game
 New to git? No issues, we've got you covered. Already know it? Play anyway, it's fun.
-Clone it **somewhere outside this repo** (don't nest repos, that's how Nexus events happen):
-
 Clone it **somewhere outside this repo** (a repo inside a repo is git inception, nobody wins):
 
 ```bash
@@ -85,9 +83,9 @@ May 'git reflog' save us.
 ```bash
 git add .
 git commit -m "week 2 done"
-git push origin <your-variant-id>
+git push origin <your-name>
 ```
-**4. Submit when asked.** Open a **Pull Request** from your branch to this repo. I'll review it and approve it. TODO: rewrite this shii, too vague
+**4. Submit when asked.** Open a **Pull Request** from your branch to this repo. I'll review it and approve it.
 
 ---
 
@@ -103,7 +101,7 @@ git push origin <your-variant-id>
 | 6 | Catch up and doubts i guess | coming soon |
 
 ---
-ehhhh, i don't know about this table, may change things depending on how heavy things might be, 
+
 ## TVA rules
 - **Skip a core task and you'll be lost by Week 4.** Consider yourself warned.
 

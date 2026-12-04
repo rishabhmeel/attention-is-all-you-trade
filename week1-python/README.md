@@ -24,8 +24,8 @@ Suit's fixed, Peter's bank account is not. Aunt May's rent is due on Friday, and
 ## What to do (in order)
 
 1. **Learn basic python.** Variables, loops, functions, lists and dicts. If you know C++ this is one evening max. Use W3Schools (links below), skip whatever looks boring.
-2. **`NumPy_Assignment.ipynb`** (Mission 1): arrays, reshaping, slicing, broadcasting, and why loops are slow. *(Core)*
-3. **`Matplotlib_and_pandas.ipynb`** (Mission 2): load the Apple data, plot it, moving averages, daily returns, and find out what ₹10,000 of buy-and-hold turns into. *(Core, the Optional / Bonus parts are actually optional)*
+2. **`numpy_intern.ipynb`** (Mission 1): arrays, reshaping, slicing, broadcasting, and why loops are slow. *(Core)*
+3. **`panma_rent.ipynb`** (Mission 2): load the Apple data, plot it, moving averages, daily returns, and find out what ₹10,000 of buy-and-hold turns into. *(Core, the Optional / Bonus parts are actually optional)*
 
 ---
 

@@ -14,6 +14,24 @@ You'll learn Python from scratch, build a bot that trades stocks (on paper, rela
 - **Git** on your laptop: [git-scm.com/downloads](https://git-scm.com/downloads). Check it worked with `git --version`.
 (would recommend using wsl broo, windows too hard to maintain, trust me, I use arch btw.)
 
+## Step 0.5: Play the git game
+New to git? No issues, we've got you covered. Already know it? Play anyway, it's fun.
+Clone it **somewhere outside this repo** (don't nest repos, that's how Nexus events happen):
+
+Clone it **somewhere outside this repo** (a repo inside a repo is git inception, nobody wins):
+
+```bash
+cd ~
+git clone https://github.com/git-game/git-game.git
+cd git-game
+cat README.md 
+```
+Every level's clue is in the README. Recommended to do **up to level 6**, after that it's up to your enthusiasm.
+
+> **Stuck on what to type?** (we've all been there, i definitely was) Run `git branch -a`. The game hides levels in branches, mostly remote ones, so this shows where you can go next. `git log` and `git log --all` also help.
+
+Keep this [git cheat sheet](https://github.com/mikeizbicki/ucr-cs100/blob/2015winter/textbook/cheatsheets/git-cheatsheet.md) open while you play.
+
 ## Step 1: Fork this repo (create your own timeline)
 Click the **Fork** button at the top right(i think) of this page. You now have your own copy at `github.com/<your-variant-id-here>/attention-is-all-you-trade`.
 
@@ -26,6 +44,7 @@ It's your branch of the multiverse, so break whatever you like.(not the screen t
 git clone https://github.com/<your-variant-id-here>/attention-is-all-you-trade.git
 cd attention-is-all-you-trade
 ```
+also google every command i make you run lol
 
 ## Step 3: Link back to the Sacred Timeline
 This lets you pull in new weeks when they drop.

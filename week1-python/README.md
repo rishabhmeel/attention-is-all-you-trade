@@ -34,9 +34,25 @@ Suit's fixed, Peter's bank account is not. Aunt May's rent is due on Friday, and
 Everyone uses the same setup: **VS Code + venv + Jupyter inside VS Code.** If your setup is same as mine, your errors will also be same as mine, and i can actually help you. Doing something fancy? you're on your own bro.
 
 ### 1. Install stuff
-- [VS Code](https://code.visualstudio.com/)
-- Open Extensions (`Ctrl+Shift+X`), install **Python** and **Jupyter** (both by Microsoft).
-- Windows people: also install the **WSL** extension and open the repo from inside WSL. (said it in the main readme, will keep saying it)
+- [VS Code](https://code.visualstudio.com/), then in Extensions (`Ctrl+Shift+X`) get:
+  - **Python** + **Jupyter** (Microsoft). They pull in Pylance, debugger and notebook stuff on their own.
+  - **WSL** if you're on Windows. (will keep saying it)
+  - Optional: **Rainbow CSV** to read `AAPL.csv`, **Git History** for when merges go weird.
+
+**Turn off AI autocomplete.** Basic hints are fine, AI writing your notebook is not (the TVA will know). Disable Copilot, Codeium, opencode etc. for this workspace, then paste this into settings JSON (`Ctrl+Shift+P` → *Open User Settings (JSON)*):
+
+```jsonc
+"editor.inlineSuggest.enabled": false,        // no grey ghost text. ghost busted.
+"chat.disableAIFeatures": true,               // no AI chat
+"editor.snippetSuggestions": "none",          // no code templates
+"editor.suggest.showSnippets": false,         // seriously, none
+"editor.wordBasedSuggestions": "off",         // no random words from your file
+"python.analysis.autoImportCompletions": false, // write your imports like a big boy
+"editor.inlayHints.enabled": "off",           // less clutter
+"editor.suggestOnTriggerCharacters": true,    // keep: np. shows numpy functions
+"editor.parameterHints.enabled": true         // keep: shows function arguments
+```
+Typing `np.` shows a list but nothing writes whole lines? You're set. Let's goooo.
 
 ### 2. Make the venv (in the repo root, NOT inside week1-python)
 Open the repo folder in VS Code, open a terminal (`` Ctrl+` ``):
